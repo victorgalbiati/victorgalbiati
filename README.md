@@ -1,21 +1,23 @@
 # Victor Galbiati
 
-**AI Engineer** — I build LLM systems that hold up in production: agents, RAG and the evaluation layer that tells you whether they actually work.
+**AI Enablement / AI Tools** em uma das maiores fintechs do Brasil. Desenho, construo e avalio soluções com LLMs e agentes, com foco no que separa uma demo de um produto confiável.
 
-## What I do
+## O que eu faço
 
-- **Agents & tool use** — multi-step agents with tool calling / MCP, guardrails, retries and tracing
-- **Retrieval (RAG)** — ingestion, chunking, hybrid search and reranking, measured with retrieval metrics instead of vibes
-- **Evaluation** — regression datasets, LLM-as-judge, model and prompt comparisons wired into CI
-- **Shipping** — Python services (FastAPI), Docker, cloud deploys, observability, cost and latency budgets
+- **IA agêntica e multi-agente**: agentes com uso de ferramentas e integrações via API, orquestrados em código (Python) ou em plataformas como o n8n
+- **Arquitetura de projetos de IA e low-code**: apoio times internos a começar com a arquitetura certa (o que vai para low-code, o que precisa de código, como escalar sem retrabalho)
+- **Mapeamento de processos e automação**: transformo processos manuais em fluxos automatizados, do levantamento com as áreas até a solução em produção
+- **Confiabilidade em produção**: guardrails, observabilidade com tracing e avaliações contínuas de modelos e agentes
+- **Governança de ferramentas de IA**: políticas de uso, hardening, controle de acesso e proteção de dados nas ferramentas de IA adotadas pela empresa
+- **Arquiteturas serverless e assíncronas** preparadas para volume real
 
 ## Stack
 
-**Languages:** Python, TypeScript, SQL  
-**LLM / AI:** Claude, OpenAI, open-weight models · LangGraph / LlamaIndex · MCP · Hugging Face  
-**Data & retrieval:** PostgreSQL + pgvector  
-**Infra:** FastAPI · Docker · GitHub Actions
+**Linguagens:** Python, SQL  
+**IA:** LLMs, agentes e sistemas multi-agente, avaliação de modelos  
+**Automação / low-code:** n8n, integrações via API  
+**Cloud:** Google Cloud (Cloud Run, BigQuery)
 
-## Contact
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/victorgalbiati/)
