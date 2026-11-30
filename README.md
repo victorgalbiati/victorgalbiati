@@ -2,6 +2,8 @@
 
 **AI Enablement / AI Tools** em uma das maiores fintechs do Brasil. Desenho, construo e avalio soluções com LLMs e agentes, com foco no que separa uma demo de um produto confiável.
 
+Soluções e arquiteturas que entreguei com diversas áreas do negócio geraram **impacto financeiro relevante, em economia e em receita habilitada**.
+
 ## O que eu faço
 
 - **IA agêntica e multi-agente**: agentes com uso de ferramentas e integrações via API, orquestrados em código (Python) ou em plataformas como o n8n
