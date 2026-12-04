@@ -4,6 +4,8 @@
 
 Soluções e arquiteturas que entreguei com diversas áreas do negócio geraram **impacto financeiro relevante, em economia e em receita habilitada**.
 
+Minha trajetória em tecnologia começou na robótica: medalhista de ouro e prata na Olimpíada Brasileira de Robótica e competidor no Mundial de Robótica (Dinamarca, 2017).
+
 ## O que eu faço
 
 - **IA agêntica e multi-agente**: agentes com uso de ferramentas e integrações via API, construídos com Google ADK e Agent Platform, ou orquestrados em plataformas como o n8n
